@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Sample Style your item UI",
-  description: "Sample Style your item UI",
+  title: "Fit confidence score",
+  description: "Fit confidence score and style guide ui redesign",
 };
 
 export default function RootLayout({
