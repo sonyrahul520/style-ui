@@ -1,20 +1,19 @@
 "use client";
 import { useState } from "react";
 import Card from "./Card";
-import { ArrowDownCircle } from "@deemlol/next-icons"
-import TabSection from "./TabSection";
+import { ChevronDown } from "@deemlol/next-icons"
 
 
 
 const MeasurementsContainer = () => {
     const[open,setOpen] = useState(false);
-    const tabAttributes = [{ id: 1, label: "Fit breakdown" }, { id: 2, label: "Compare sizes" }];
-    const measureAttributes = [ "Chest", "Waist", "Hip", "Length"];
+    const tabAttributes = [{ id: 1, label: "Fit breakdown",ContentHeading: "Enter Your Measurements" }, { id: 2, label: "Compare sizes", ContentHeading: "Garment Measurements" }];
+
     
     return(
         <div className="mt-4">
             <Card cardName="Find your Fit confidence score" open={open}
-                icon={<ArrowDownCircle size={24} color="#051310ff" onClick={() => setOpen(!open)}/>} tabDetails={tabAttributes} />
+                icon={<ChevronDown size={28} color="#174235ff" strokeWidth={1} onClick={() => setOpen(!open)}/>} tabDetails={tabAttributes} />
               
         </div>
     );

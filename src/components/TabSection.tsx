@@ -1,8 +1,10 @@
 import React, { useState } from "react";
+import Form from "./Form";
 
 type TabOption = {
   id: number;
   label: string;
+  ContentHeading?: string;
 };
 
 type TabSectionProps = {
@@ -34,9 +36,10 @@ const TabSection: React.FC<TabSectionProps> = ({ options, initialId, className =
       <div className="mt-4">
         {options.map((opt) => (
           <div key={opt.id} style={{ display: opt.id === activeId ? undefined : "none" }}>
-            "Content for {opt.label}"
+            {opt.ContentHeading && <div className="text-md text-left font-semibold px-2 mt-2">{opt.ContentHeading}</div>}
           </div>
         ))}
+        <Form/>
       </div>
     </div>
   );
