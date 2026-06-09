@@ -7,7 +7,7 @@ import { ChevronDown } from "@deemlol/next-icons"
 
 const MeasurementsContainer = () => {
     const[open,setOpen] = useState(false);
-    const tabAttributes = [{ id: 1, label: "Fit breakdown",ContentHeading: "Enter Your Measurements" }, { id: 2, label: "Compare sizes", ContentHeading: "Garment Measurements" }];
+    const tabAttributes = [{ id: 1, label: "Fit breakdown",ContentHeading: "" }, { id: 2, label: "Compare sizes", ContentHeading: "Garment Measurements" }];
 
     
     return(

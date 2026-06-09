@@ -90,7 +90,7 @@ export function Form() {
             Enter your body measurements in inches to get personalized fit recommendations
           </p>
 
-          <div className="space-y-8">
+          <div className="space-y-8 px-2">
             <div>
               <div className="flex justify-between items-center mb-3">
                 <label className="text-sm font-medium text-gray-700">
